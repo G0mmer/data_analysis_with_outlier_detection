@@ -1,0 +1,22 @@
+{
+  "dataset": "cardio",
+  "n_rows": 1831,
+  "n_features": 21,
+  "n_normal": 1655,
+  "n_anomaly": 176,
+  "anomaly_fraction": 0.0961223375204806,
+  "majority_accuracy": 0.9038776624795194,
+  "normal_to_anomaly_ratio": 9.403409090909092,
+  "missing_cells": 0,
+  "inf_cells": 0,
+  "constant_features": 0,
+  "near_constant_features_99pct": 1,
+  "duplicate_rows_extra": 9,
+  "rows_in_duplicate_groups": 16,
+  "conflicting_duplicate_groups": 0,
+  "std_max_to_min": 557167.3132870567,
+  "high_pearson_pairs_abs_ge_0_9": 2,
+  "high_spearman_pairs_abs_ge_0_9": 2,
+  "features_abs_skew_gt_2": 6,
+  "source_looks_standardized": false
+}

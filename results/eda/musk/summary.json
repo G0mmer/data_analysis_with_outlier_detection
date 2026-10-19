@@ -1,0 +1,22 @@
+{
+  "dataset": "musk",
+  "n_rows": 3062,
+  "n_features": 166,
+  "n_normal": 2965,
+  "n_anomaly": 97,
+  "anomaly_fraction": 0.03167864141084259,
+  "majority_accuracy": 0.9683213585891575,
+  "normal_to_anomaly_ratio": 30.567010309278352,
+  "missing_cells": 0,
+  "inf_cells": 0,
+  "constant_features": 0,
+  "near_constant_features_99pct": 0,
+  "duplicate_rows_extra": 0,
+  "rows_in_duplicate_groups": 0,
+  "conflicting_duplicate_groups": 0,
+  "std_max_to_min": 13.067392245013874,
+  "high_pearson_pairs_abs_ge_0_9": 156,
+  "high_spearman_pairs_abs_ge_0_9": 79,
+  "features_abs_skew_gt_2": 9,
+  "source_looks_standardized": false
+}

@@ -1,0 +1,22 @@
+feature,mat_column_1based,role,description,source_feature
+f001,1,numeric_feature,"Oryginalna skala UCI CTG, arkusz Data; obserwacje i etykiety zgodne z ODDS.",LB
+f002,2,numeric_feature,"Oryginalna skala UCI CTG, arkusz Data; obserwacje i etykiety zgodne z ODDS.",AC
+f003,3,numeric_feature,"Oryginalna skala UCI CTG, arkusz Data; obserwacje i etykiety zgodne z ODDS.",FM
+f004,4,numeric_feature,"Oryginalna skala UCI CTG, arkusz Data; obserwacje i etykiety zgodne z ODDS.",UC
+f005,5,numeric_feature,"Oryginalna skala UCI CTG, arkusz Data; obserwacje i etykiety zgodne z ODDS.",DL
+f006,6,numeric_feature,"Oryginalna skala UCI CTG, arkusz Data; obserwacje i etykiety zgodne z ODDS.",DS
+f007,7,numeric_feature,"Oryginalna skala UCI CTG, arkusz Data; obserwacje i etykiety zgodne z ODDS.",DP
+f008,8,numeric_feature,"Oryginalna skala UCI CTG, arkusz Data; obserwacje i etykiety zgodne z ODDS.",ASTV
+f009,9,numeric_feature,"Oryginalna skala UCI CTG, arkusz Data; obserwacje i etykiety zgodne z ODDS.",MSTV
+f010,10,numeric_feature,"Oryginalna skala UCI CTG, arkusz Data; obserwacje i etykiety zgodne z ODDS.",ALTV
+f011,11,numeric_feature,"Oryginalna skala UCI CTG, arkusz Data; obserwacje i etykiety zgodne z ODDS.",MLTV
+f012,12,numeric_feature,"Oryginalna skala UCI CTG, arkusz Data; obserwacje i etykiety zgodne z ODDS.",Width
+f013,13,numeric_feature,"Oryginalna skala UCI CTG, arkusz Data; obserwacje i etykiety zgodne z ODDS.",Min
+f014,14,numeric_feature,"Oryginalna skala UCI CTG, arkusz Data; obserwacje i etykiety zgodne z ODDS.",Max
+f015,15,numeric_feature,"Oryginalna skala UCI CTG, arkusz Data; obserwacje i etykiety zgodne z ODDS.",Nmax
+f016,16,numeric_feature,"Oryginalna skala UCI CTG, arkusz Data; obserwacje i etykiety zgodne z ODDS.",Nzeros
+f017,17,numeric_feature,"Oryginalna skala UCI CTG, arkusz Data; obserwacje i etykiety zgodne z ODDS.",Mode
+f018,18,numeric_feature,"Oryginalna skala UCI CTG, arkusz Data; obserwacje i etykiety zgodne z ODDS.",Mean
+f019,19,numeric_feature,"Oryginalna skala UCI CTG, arkusz Data; obserwacje i etykiety zgodne z ODDS.",Median
+f020,20,numeric_feature,"Oryginalna skala UCI CTG, arkusz Data; obserwacje i etykiety zgodne z ODDS.",Variance
+f021,21,numeric_feature,"Oryginalna skala UCI CTG, arkusz Data; obserwacje i etykiety zgodne z ODDS.",Tendency

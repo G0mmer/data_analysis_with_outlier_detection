@@ -1,0 +1,4 @@
+dataset,n_rows,n_features,n_normal,n_anomaly,anomaly_fraction,majority_accuracy,normal_to_anomaly_ratio,missing_cells,inf_cells,constant_features,near_constant_features_99pct,duplicate_rows_extra,rows_in_duplicate_groups,conflicting_duplicate_groups,std_max_to_min,high_pearson_pairs_abs_ge_0_9,high_spearman_pairs_abs_ge_0_9,features_abs_skew_gt_2,source_looks_standardized
+cardio,1831,21,1655,176,0.0961223375204806,0.9038776624795194,9.403409090909092,0,0,0,1,9,16,0,557167.3132870567,2,2,6,False
+musk,3062,166,2965,97,0.03167864141084259,0.9683213585891575,30.567010309278352,0,0,0,0,0,0,0,13.067392245013874,156,79,9,False
+satimage-2,5803,36,5732,71,0.0122350508357746,0.9877649491642254,80.73239436619718,0,0,0,0,2,4,0,1.5310098864846278,71,68,0,False

@@ -1,0 +1,22 @@
+{
+  "dataset": "satimage-2",
+  "n_rows": 5803,
+  "n_features": 36,
+  "n_normal": 5732,
+  "n_anomaly": 71,
+  "anomaly_fraction": 0.0122350508357746,
+  "majority_accuracy": 0.9877649491642254,
+  "normal_to_anomaly_ratio": 80.73239436619718,
+  "missing_cells": 0,
+  "inf_cells": 0,
+  "constant_features": 0,
+  "near_constant_features_99pct": 0,
+  "duplicate_rows_extra": 2,
+  "rows_in_duplicate_groups": 4,
+  "conflicting_duplicate_groups": 0,
+  "std_max_to_min": 1.5310098864846278,
+  "high_pearson_pairs_abs_ge_0_9": 71,
+  "high_spearman_pairs_abs_ge_0_9": 68,
+  "features_abs_skew_gt_2": 0,
+  "source_looks_standardized": false
+}

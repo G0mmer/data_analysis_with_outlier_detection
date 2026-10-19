@@ -1,0 +1,50 @@
+{
+  "cardio": {
+    "page": "https://shebuti.com/cardiotocogrpahy-dataset/",
+    "url": "https://www.dropbox.com/scl/fi/a1v7m3p1kbcnte1/cardio.mat?rlkey=84oboq7oqussys4iqi2b3kgv2&dl=1",
+    "shape": [
+      1831,
+      21
+    ],
+    "outliers": 176,
+    "description": "ODDS: normalne kardiotokogramy vs patologiczne; klasa suspect pominięta.",
+    "path": "data/raw/odds/cardio.mat",
+    "sha256": "5e568b6a73711012c481fa6cc984ab9c68e9a4fa44d6aeb3b43efa381c3f695b",
+    "label_mapping": {
+      "0": "inlier",
+      "1": "outlier"
+    }
+  },
+  "musk": {
+    "page": "https://shebuti.com/musk-dataset/",
+    "url": "https://www.dropbox.com/scl/fi/o9nk6gv7pgeouop/musk.mat?rlkey=cjp9trvd1sulnt5u1apg2j46p&dl=1",
+    "shape": [
+      3062,
+      166
+    ],
+    "outliers": 97,
+    "description": "ODDS: non-musk j146, j147, 252 jako norma; musk 213 i 211 jako anomalie.",
+    "path": "data/raw/odds/musk.mat",
+    "sha256": "50bbf414caceb66cfe6f6b1eb7c1ff7c6eb1e6d87173f7bb597ba55cd3dc5493",
+    "label_mapping": {
+      "0": "inlier",
+      "1": "outlier"
+    }
+  },
+  "satimage-2": {
+    "page": "https://shebuti.com/satimage-2-dataset/",
+    "url": "https://www.dropbox.com/scl/fi/s4uymhnzj1ec1hu/satimage-2.mat?rlkey=f40h6so1cy2njmvz3nuu57vhy&dl=1",
+    "shape": [
+      5803,
+      36
+    ],
+    "outliers": 71,
+    "description": "ODDS: połączone źródłowe train/test; klasa 2 ograniczona do 71 anomalii, reszta to norma.",
+    "path": "data/raw/odds/satimage-2.mat",
+    "sha256": "95c37a07cea2cb201f6900d14f521510e10b6b2f0074c06ac46d3157440ec67b",
+    "label_mapping": {
+      "0": "inlier",
+      "1": "outlier"
+    }
+  }
+}
