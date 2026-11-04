@@ -1,7 +1,0 @@
-X: 5803 wierszy, 36 kolumn (numeryczne: 36, kategoryczne/inne: 0, logiczne: 0, czasowe: 0).
-Liczba sygnałów ostrzegawczych: 1
-  [WARN] [cały zbiór X]: zduplikowane wiersze — 2 duplikatów (0.0%)
-Shapiro-Wilk + BH (alpha=0.01): 0/36 bez podstaw do odrzucenia H0 (0.0%); 36/36 z odrzuconą H0 (100.0%); pominięto 0.
-y: 5803 wierszy, 2 unikalnych wartości; typ zadania: classification
-Liczba sygnałów ostrzegawczych: 1
-  [WARN] is_anomaly: silne niezbalansowanie — max/min=80.7; 0=5732 (98.8%), 1=71 (1.2%)
