@@ -1,2 +1,2 @@
-poziom,kolumna,problem,szczegóły
-WARN,is_anomaly,silne niezbalansowanie,"max/min=30.6; 0=2965 (96.8%), 1=97 (3.2%)"
+level,column,issue,details
+WARN,is_anomaly,strong class imbalance,"max/min=30.6; 0=2965 (96.8%), 1=97 (3.2%)"

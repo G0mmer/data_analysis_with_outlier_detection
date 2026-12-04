@@ -1,224 +1,224 @@
 dataset,feature,label,description
-cardio,f001,LB,bazowa częstość rytmu serca płodu
-cardio,f002,AC,akceleracje na sekundę
-cardio,f003,FM,ruchy płodu na sekundę
-cardio,f004,UC,skurcze macicy na sekundę
-cardio,f005,DL,lekkie deceleracje na sekundę
-cardio,f006,DS,ciężkie deceleracje na sekundę
-cardio,f007,DP,przedłużone deceleracje na sekundę
-cardio,f008,ASTV,odsetek czasu z nieprawidłową zmiennością krótkoterminową
-cardio,f009,MSTV,średnia zmienność krótkoterminowa
-cardio,f010,ALTV,odsetek czasu z nieprawidłową zmiennością długoterminową
-cardio,f011,MLTV,średnia zmienność długoterminowa
-cardio,f012,Width,szerokość histogramu FHR
-cardio,f013,Min,minimum histogramu FHR
-cardio,f014,Max,maksimum histogramu FHR
-cardio,f015,Nmax,liczba szczytów histogramu
-cardio,f016,Nzeros,liczba zer histogramu
-cardio,f017,Mode,moda histogramu FHR
-cardio,f018,Mean,średnia histogramu FHR
-cardio,f019,Median,mediana histogramu FHR
-cardio,f020,Variance,wariancja histogramu FHR
-cardio,f021,Tendency,tendencja histogramu FHR
-musk,f001,promień 1,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f002,promień 2,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f003,promień 3,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f004,promień 4,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f005,promień 5,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f006,promień 6,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f007,promień 7,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f008,promień 8,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f009,promień 9,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f010,promień 10,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f011,promień 11,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f012,promień 12,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f013,promień 13,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f014,promień 14,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f015,promień 15,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f016,promień 16,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f017,promień 17,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f018,promień 18,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f019,promień 19,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f020,promień 20,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f021,promień 21,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f022,promień 22,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f023,promień 23,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f024,promień 24,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f025,promień 25,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f026,promień 26,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f027,promień 27,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f028,promień 28,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f029,promień 29,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f030,promień 30,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f031,promień 31,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f032,promień 32,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f033,promień 33,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f034,promień 34,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f035,promień 35,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f036,promień 36,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f037,promień 37,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f038,promień 38,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f039,promień 39,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f040,promień 40,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f041,promień 41,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f042,promień 42,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f043,promień 43,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f044,promień 44,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f045,promień 45,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f046,promień 46,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f047,promień 47,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f048,promień 48,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f049,promień 49,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f050,promień 50,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f051,promień 51,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f052,promień 52,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f053,promień 53,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f054,promień 54,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f055,promień 55,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f056,promień 56,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f057,promień 57,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f058,promień 58,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f059,promień 59,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f060,promień 60,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f061,promień 61,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f062,promień 62,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f063,promień 63,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f064,promień 64,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f065,promień 65,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f066,promień 66,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f067,promień 67,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f068,promień 68,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f069,promień 69,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f070,promień 70,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f071,promień 71,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f072,promień 72,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f073,promień 73,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f074,promień 74,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f075,promień 75,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f076,promień 76,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f077,promień 77,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f078,promień 78,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f079,promień 79,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f080,promień 80,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f081,promień 81,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f082,promień 82,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f083,promień 83,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f084,promień 84,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f085,promień 85,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f086,promień 86,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f087,promień 87,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f088,promień 88,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f089,promień 89,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f090,promień 90,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f091,promień 91,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f092,promień 92,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f093,promień 93,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f094,promień 94,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f095,promień 95,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f096,promień 96,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f097,promień 97,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f098,promień 98,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f099,promień 99,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f100,promień 100,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f101,promień 101,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f102,promień 102,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f103,promień 103,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f104,promień 104,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f105,promień 105,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f106,promień 106,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f107,promień 107,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f108,promień 108,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f109,promień 109,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f110,promień 110,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f111,promień 111,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f112,promień 112,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f113,promień 113,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f114,promień 114,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f115,promień 115,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f116,promień 116,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f117,promień 117,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f118,promień 118,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f119,promień 119,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f120,promień 120,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f121,promień 121,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f122,promień 122,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f123,promień 123,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f124,promień 124,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f125,promień 125,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f126,promień 126,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f127,promień 127,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f128,promień 128,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f129,promień 129,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f130,promień 130,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f131,promień 131,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f132,promień 132,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f133,promień 133,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f134,promień 134,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f135,promień 135,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f136,promień 136,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f137,promień 137,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f138,promień 138,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f139,promień 139,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f140,promień 140,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f141,promień 141,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f142,promień 142,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f143,promień 143,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f144,promień 144,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f145,promień 145,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f146,promień 146,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f147,promień 147,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f148,promień 148,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f149,promień 149,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f150,promień 150,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f151,promień 151,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f152,promień 152,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f153,promień 153,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f154,promień 154,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f155,promień 155,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f156,promień 156,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f157,promień 157,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f158,promień 158,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f159,promień 159,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f160,promień 160,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f161,promień 161,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f162,promień 162,odległość wzdłuż promienia; kierunek nie ma nazwy chemicznej
-musk,f163,OXY-DIS,geometria atomu tlenu względem punktu odniesienia
-musk,f164,OXY-X,geometria atomu tlenu względem punktu odniesienia
-musk,f165,OXY-Y,geometria atomu tlenu względem punktu odniesienia
-musk,f166,OXY-Z,geometria atomu tlenu względem punktu odniesienia
-satimage-2,f001,P1/B1,"pozycja (1,1) w oknie 3x3; kanał 1"
-satimage-2,f002,P1/B2,"pozycja (1,1) w oknie 3x3; kanał 2"
-satimage-2,f003,P1/B3,"pozycja (1,1) w oknie 3x3; kanał 3"
-satimage-2,f004,P1/B4,"pozycja (1,1) w oknie 3x3; kanał 4"
-satimage-2,f005,P2/B1,"pozycja (1,2) w oknie 3x3; kanał 1"
-satimage-2,f006,P2/B2,"pozycja (1,2) w oknie 3x3; kanał 2"
-satimage-2,f007,P2/B3,"pozycja (1,2) w oknie 3x3; kanał 3"
-satimage-2,f008,P2/B4,"pozycja (1,2) w oknie 3x3; kanał 4"
-satimage-2,f009,P3/B1,"pozycja (1,3) w oknie 3x3; kanał 1"
-satimage-2,f010,P3/B2,"pozycja (1,3) w oknie 3x3; kanał 2"
-satimage-2,f011,P3/B3,"pozycja (1,3) w oknie 3x3; kanał 3"
-satimage-2,f012,P3/B4,"pozycja (1,3) w oknie 3x3; kanał 4"
-satimage-2,f013,P4/B1,"pozycja (2,1) w oknie 3x3; kanał 1"
-satimage-2,f014,P4/B2,"pozycja (2,1) w oknie 3x3; kanał 2"
-satimage-2,f015,P4/B3,"pozycja (2,1) w oknie 3x3; kanał 3"
-satimage-2,f016,P4/B4,"pozycja (2,1) w oknie 3x3; kanał 4"
-satimage-2,f017,P5/B1,"pozycja (2,2) w oknie 3x3; kanał 1"
-satimage-2,f018,P5/B2,"pozycja (2,2) w oknie 3x3; kanał 2"
-satimage-2,f019,P5/B3,"pozycja (2,2) w oknie 3x3; kanał 3"
-satimage-2,f020,P5/B4,"pozycja (2,2) w oknie 3x3; kanał 4"
-satimage-2,f021,P6/B1,"pozycja (2,3) w oknie 3x3; kanał 1"
-satimage-2,f022,P6/B2,"pozycja (2,3) w oknie 3x3; kanał 2"
-satimage-2,f023,P6/B3,"pozycja (2,3) w oknie 3x3; kanał 3"
-satimage-2,f024,P6/B4,"pozycja (2,3) w oknie 3x3; kanał 4"
-satimage-2,f025,P7/B1,"pozycja (3,1) w oknie 3x3; kanał 1"
-satimage-2,f026,P7/B2,"pozycja (3,1) w oknie 3x3; kanał 2"
-satimage-2,f027,P7/B3,"pozycja (3,1) w oknie 3x3; kanał 3"
-satimage-2,f028,P7/B4,"pozycja (3,1) w oknie 3x3; kanał 4"
-satimage-2,f029,P8/B1,"pozycja (3,2) w oknie 3x3; kanał 1"
-satimage-2,f030,P8/B2,"pozycja (3,2) w oknie 3x3; kanał 2"
-satimage-2,f031,P8/B3,"pozycja (3,2) w oknie 3x3; kanał 3"
-satimage-2,f032,P8/B4,"pozycja (3,2) w oknie 3x3; kanał 4"
-satimage-2,f033,P9/B1,"pozycja (3,3) w oknie 3x3; kanał 1"
-satimage-2,f034,P9/B2,"pozycja (3,3) w oknie 3x3; kanał 2"
-satimage-2,f035,P9/B3,"pozycja (3,3) w oknie 3x3; kanał 3"
-satimage-2,f036,P9/B4,"pozycja (3,3) w oknie 3x3; kanał 4"
+cardio,f001,LB,fetal heart rate (FHR) baseline
+cardio,f002,AC,accelerations per second
+cardio,f003,FM,fetal movements per second
+cardio,f004,UC,uterine contractions per second
+cardio,f005,DL,light decelerations per second
+cardio,f006,DS,severe decelerations per second
+cardio,f007,DP,prolonged decelerations per second
+cardio,f008,ASTV,percentage of time with abnormal short-term variability
+cardio,f009,MSTV,mean short-term variability
+cardio,f010,ALTV,percentage of time with abnormal long-term variability
+cardio,f011,MLTV,mean long-term variability
+cardio,f012,Width,FHR histogram width
+cardio,f013,Min,FHR histogram minimum
+cardio,f014,Max,FHR histogram maximum
+cardio,f015,Nmax,number of histogram peaks
+cardio,f016,Nzeros,number of histogram zeros
+cardio,f017,Mode,FHR histogram mode
+cardio,f018,Mean,FHR histogram mean
+cardio,f019,Median,FHR histogram median
+cardio,f020,Variance,FHR histogram variance
+cardio,f021,Tendency,FHR histogram tendency
+musk,f001,ray 1,distance along ray; direction has no documented chemical name
+musk,f002,ray 2,distance along ray; direction has no documented chemical name
+musk,f003,ray 3,distance along ray; direction has no documented chemical name
+musk,f004,ray 4,distance along ray; direction has no documented chemical name
+musk,f005,ray 5,distance along ray; direction has no documented chemical name
+musk,f006,ray 6,distance along ray; direction has no documented chemical name
+musk,f007,ray 7,distance along ray; direction has no documented chemical name
+musk,f008,ray 8,distance along ray; direction has no documented chemical name
+musk,f009,ray 9,distance along ray; direction has no documented chemical name
+musk,f010,ray 10,distance along ray; direction has no documented chemical name
+musk,f011,ray 11,distance along ray; direction has no documented chemical name
+musk,f012,ray 12,distance along ray; direction has no documented chemical name
+musk,f013,ray 13,distance along ray; direction has no documented chemical name
+musk,f014,ray 14,distance along ray; direction has no documented chemical name
+musk,f015,ray 15,distance along ray; direction has no documented chemical name
+musk,f016,ray 16,distance along ray; direction has no documented chemical name
+musk,f017,ray 17,distance along ray; direction has no documented chemical name
+musk,f018,ray 18,distance along ray; direction has no documented chemical name
+musk,f019,ray 19,distance along ray; direction has no documented chemical name
+musk,f020,ray 20,distance along ray; direction has no documented chemical name
+musk,f021,ray 21,distance along ray; direction has no documented chemical name
+musk,f022,ray 22,distance along ray; direction has no documented chemical name
+musk,f023,ray 23,distance along ray; direction has no documented chemical name
+musk,f024,ray 24,distance along ray; direction has no documented chemical name
+musk,f025,ray 25,distance along ray; direction has no documented chemical name
+musk,f026,ray 26,distance along ray; direction has no documented chemical name
+musk,f027,ray 27,distance along ray; direction has no documented chemical name
+musk,f028,ray 28,distance along ray; direction has no documented chemical name
+musk,f029,ray 29,distance along ray; direction has no documented chemical name
+musk,f030,ray 30,distance along ray; direction has no documented chemical name
+musk,f031,ray 31,distance along ray; direction has no documented chemical name
+musk,f032,ray 32,distance along ray; direction has no documented chemical name
+musk,f033,ray 33,distance along ray; direction has no documented chemical name
+musk,f034,ray 34,distance along ray; direction has no documented chemical name
+musk,f035,ray 35,distance along ray; direction has no documented chemical name
+musk,f036,ray 36,distance along ray; direction has no documented chemical name
+musk,f037,ray 37,distance along ray; direction has no documented chemical name
+musk,f038,ray 38,distance along ray; direction has no documented chemical name
+musk,f039,ray 39,distance along ray; direction has no documented chemical name
+musk,f040,ray 40,distance along ray; direction has no documented chemical name
+musk,f041,ray 41,distance along ray; direction has no documented chemical name
+musk,f042,ray 42,distance along ray; direction has no documented chemical name
+musk,f043,ray 43,distance along ray; direction has no documented chemical name
+musk,f044,ray 44,distance along ray; direction has no documented chemical name
+musk,f045,ray 45,distance along ray; direction has no documented chemical name
+musk,f046,ray 46,distance along ray; direction has no documented chemical name
+musk,f047,ray 47,distance along ray; direction has no documented chemical name
+musk,f048,ray 48,distance along ray; direction has no documented chemical name
+musk,f049,ray 49,distance along ray; direction has no documented chemical name
+musk,f050,ray 50,distance along ray; direction has no documented chemical name
+musk,f051,ray 51,distance along ray; direction has no documented chemical name
+musk,f052,ray 52,distance along ray; direction has no documented chemical name
+musk,f053,ray 53,distance along ray; direction has no documented chemical name
+musk,f054,ray 54,distance along ray; direction has no documented chemical name
+musk,f055,ray 55,distance along ray; direction has no documented chemical name
+musk,f056,ray 56,distance along ray; direction has no documented chemical name
+musk,f057,ray 57,distance along ray; direction has no documented chemical name
+musk,f058,ray 58,distance along ray; direction has no documented chemical name
+musk,f059,ray 59,distance along ray; direction has no documented chemical name
+musk,f060,ray 60,distance along ray; direction has no documented chemical name
+musk,f061,ray 61,distance along ray; direction has no documented chemical name
+musk,f062,ray 62,distance along ray; direction has no documented chemical name
+musk,f063,ray 63,distance along ray; direction has no documented chemical name
+musk,f064,ray 64,distance along ray; direction has no documented chemical name
+musk,f065,ray 65,distance along ray; direction has no documented chemical name
+musk,f066,ray 66,distance along ray; direction has no documented chemical name
+musk,f067,ray 67,distance along ray; direction has no documented chemical name
+musk,f068,ray 68,distance along ray; direction has no documented chemical name
+musk,f069,ray 69,distance along ray; direction has no documented chemical name
+musk,f070,ray 70,distance along ray; direction has no documented chemical name
+musk,f071,ray 71,distance along ray; direction has no documented chemical name
+musk,f072,ray 72,distance along ray; direction has no documented chemical name
+musk,f073,ray 73,distance along ray; direction has no documented chemical name
+musk,f074,ray 74,distance along ray; direction has no documented chemical name
+musk,f075,ray 75,distance along ray; direction has no documented chemical name
+musk,f076,ray 76,distance along ray; direction has no documented chemical name
+musk,f077,ray 77,distance along ray; direction has no documented chemical name
+musk,f078,ray 78,distance along ray; direction has no documented chemical name
+musk,f079,ray 79,distance along ray; direction has no documented chemical name
+musk,f080,ray 80,distance along ray; direction has no documented chemical name
+musk,f081,ray 81,distance along ray; direction has no documented chemical name
+musk,f082,ray 82,distance along ray; direction has no documented chemical name
+musk,f083,ray 83,distance along ray; direction has no documented chemical name
+musk,f084,ray 84,distance along ray; direction has no documented chemical name
+musk,f085,ray 85,distance along ray; direction has no documented chemical name
+musk,f086,ray 86,distance along ray; direction has no documented chemical name
+musk,f087,ray 87,distance along ray; direction has no documented chemical name
+musk,f088,ray 88,distance along ray; direction has no documented chemical name
+musk,f089,ray 89,distance along ray; direction has no documented chemical name
+musk,f090,ray 90,distance along ray; direction has no documented chemical name
+musk,f091,ray 91,distance along ray; direction has no documented chemical name
+musk,f092,ray 92,distance along ray; direction has no documented chemical name
+musk,f093,ray 93,distance along ray; direction has no documented chemical name
+musk,f094,ray 94,distance along ray; direction has no documented chemical name
+musk,f095,ray 95,distance along ray; direction has no documented chemical name
+musk,f096,ray 96,distance along ray; direction has no documented chemical name
+musk,f097,ray 97,distance along ray; direction has no documented chemical name
+musk,f098,ray 98,distance along ray; direction has no documented chemical name
+musk,f099,ray 99,distance along ray; direction has no documented chemical name
+musk,f100,ray 100,distance along ray; direction has no documented chemical name
+musk,f101,ray 101,distance along ray; direction has no documented chemical name
+musk,f102,ray 102,distance along ray; direction has no documented chemical name
+musk,f103,ray 103,distance along ray; direction has no documented chemical name
+musk,f104,ray 104,distance along ray; direction has no documented chemical name
+musk,f105,ray 105,distance along ray; direction has no documented chemical name
+musk,f106,ray 106,distance along ray; direction has no documented chemical name
+musk,f107,ray 107,distance along ray; direction has no documented chemical name
+musk,f108,ray 108,distance along ray; direction has no documented chemical name
+musk,f109,ray 109,distance along ray; direction has no documented chemical name
+musk,f110,ray 110,distance along ray; direction has no documented chemical name
+musk,f111,ray 111,distance along ray; direction has no documented chemical name
+musk,f112,ray 112,distance along ray; direction has no documented chemical name
+musk,f113,ray 113,distance along ray; direction has no documented chemical name
+musk,f114,ray 114,distance along ray; direction has no documented chemical name
+musk,f115,ray 115,distance along ray; direction has no documented chemical name
+musk,f116,ray 116,distance along ray; direction has no documented chemical name
+musk,f117,ray 117,distance along ray; direction has no documented chemical name
+musk,f118,ray 118,distance along ray; direction has no documented chemical name
+musk,f119,ray 119,distance along ray; direction has no documented chemical name
+musk,f120,ray 120,distance along ray; direction has no documented chemical name
+musk,f121,ray 121,distance along ray; direction has no documented chemical name
+musk,f122,ray 122,distance along ray; direction has no documented chemical name
+musk,f123,ray 123,distance along ray; direction has no documented chemical name
+musk,f124,ray 124,distance along ray; direction has no documented chemical name
+musk,f125,ray 125,distance along ray; direction has no documented chemical name
+musk,f126,ray 126,distance along ray; direction has no documented chemical name
+musk,f127,ray 127,distance along ray; direction has no documented chemical name
+musk,f128,ray 128,distance along ray; direction has no documented chemical name
+musk,f129,ray 129,distance along ray; direction has no documented chemical name
+musk,f130,ray 130,distance along ray; direction has no documented chemical name
+musk,f131,ray 131,distance along ray; direction has no documented chemical name
+musk,f132,ray 132,distance along ray; direction has no documented chemical name
+musk,f133,ray 133,distance along ray; direction has no documented chemical name
+musk,f134,ray 134,distance along ray; direction has no documented chemical name
+musk,f135,ray 135,distance along ray; direction has no documented chemical name
+musk,f136,ray 136,distance along ray; direction has no documented chemical name
+musk,f137,ray 137,distance along ray; direction has no documented chemical name
+musk,f138,ray 138,distance along ray; direction has no documented chemical name
+musk,f139,ray 139,distance along ray; direction has no documented chemical name
+musk,f140,ray 140,distance along ray; direction has no documented chemical name
+musk,f141,ray 141,distance along ray; direction has no documented chemical name
+musk,f142,ray 142,distance along ray; direction has no documented chemical name
+musk,f143,ray 143,distance along ray; direction has no documented chemical name
+musk,f144,ray 144,distance along ray; direction has no documented chemical name
+musk,f145,ray 145,distance along ray; direction has no documented chemical name
+musk,f146,ray 146,distance along ray; direction has no documented chemical name
+musk,f147,ray 147,distance along ray; direction has no documented chemical name
+musk,f148,ray 148,distance along ray; direction has no documented chemical name
+musk,f149,ray 149,distance along ray; direction has no documented chemical name
+musk,f150,ray 150,distance along ray; direction has no documented chemical name
+musk,f151,ray 151,distance along ray; direction has no documented chemical name
+musk,f152,ray 152,distance along ray; direction has no documented chemical name
+musk,f153,ray 153,distance along ray; direction has no documented chemical name
+musk,f154,ray 154,distance along ray; direction has no documented chemical name
+musk,f155,ray 155,distance along ray; direction has no documented chemical name
+musk,f156,ray 156,distance along ray; direction has no documented chemical name
+musk,f157,ray 157,distance along ray; direction has no documented chemical name
+musk,f158,ray 158,distance along ray; direction has no documented chemical name
+musk,f159,ray 159,distance along ray; direction has no documented chemical name
+musk,f160,ray 160,distance along ray; direction has no documented chemical name
+musk,f161,ray 161,distance along ray; direction has no documented chemical name
+musk,f162,ray 162,distance along ray; direction has no documented chemical name
+musk,f163,OXY-DIS,oxygen atom geometry relative to reference point
+musk,f164,OXY-X,oxygen atom geometry relative to reference point
+musk,f165,OXY-Y,oxygen atom geometry relative to reference point
+musk,f166,OXY-Z,oxygen atom geometry relative to reference point
+satimage-2,f001,P1/B1,"position (1,1) in 3x3 window; band 1"
+satimage-2,f002,P1/B2,"position (1,1) in 3x3 window; band 2"
+satimage-2,f003,P1/B3,"position (1,1) in 3x3 window; band 3"
+satimage-2,f004,P1/B4,"position (1,1) in 3x3 window; band 4"
+satimage-2,f005,P2/B1,"position (1,2) in 3x3 window; band 1"
+satimage-2,f006,P2/B2,"position (1,2) in 3x3 window; band 2"
+satimage-2,f007,P2/B3,"position (1,2) in 3x3 window; band 3"
+satimage-2,f008,P2/B4,"position (1,2) in 3x3 window; band 4"
+satimage-2,f009,P3/B1,"position (1,3) in 3x3 window; band 1"
+satimage-2,f010,P3/B2,"position (1,3) in 3x3 window; band 2"
+satimage-2,f011,P3/B3,"position (1,3) in 3x3 window; band 3"
+satimage-2,f012,P3/B4,"position (1,3) in 3x3 window; band 4"
+satimage-2,f013,P4/B1,"position (2,1) in 3x3 window; band 1"
+satimage-2,f014,P4/B2,"position (2,1) in 3x3 window; band 2"
+satimage-2,f015,P4/B3,"position (2,1) in 3x3 window; band 3"
+satimage-2,f016,P4/B4,"position (2,1) in 3x3 window; band 4"
+satimage-2,f017,P5/B1,"position (2,2) in 3x3 window; band 1"
+satimage-2,f018,P5/B2,"position (2,2) in 3x3 window; band 2"
+satimage-2,f019,P5/B3,"position (2,2) in 3x3 window; band 3"
+satimage-2,f020,P5/B4,"position (2,2) in 3x3 window; band 4"
+satimage-2,f021,P6/B1,"position (2,3) in 3x3 window; band 1"
+satimage-2,f022,P6/B2,"position (2,3) in 3x3 window; band 2"
+satimage-2,f023,P6/B3,"position (2,3) in 3x3 window; band 3"
+satimage-2,f024,P6/B4,"position (2,3) in 3x3 window; band 4"
+satimage-2,f025,P7/B1,"position (3,1) in 3x3 window; band 1"
+satimage-2,f026,P7/B2,"position (3,1) in 3x3 window; band 2"
+satimage-2,f027,P7/B3,"position (3,1) in 3x3 window; band 3"
+satimage-2,f028,P7/B4,"position (3,1) in 3x3 window; band 4"
+satimage-2,f029,P8/B1,"position (3,2) in 3x3 window; band 1"
+satimage-2,f030,P8/B2,"position (3,2) in 3x3 window; band 2"
+satimage-2,f031,P8/B3,"position (3,2) in 3x3 window; band 3"
+satimage-2,f032,P8/B4,"position (3,2) in 3x3 window; band 4"
+satimage-2,f033,P9/B1,"position (3,3) in 3x3 window; band 1"
+satimage-2,f034,P9/B2,"position (3,3) in 3x3 window; band 2"
+satimage-2,f035,P9/B3,"position (3,3) in 3x3 window; band 3"
+satimage-2,f036,P9/B4,"position (3,3) in 3x3 window; band 4"

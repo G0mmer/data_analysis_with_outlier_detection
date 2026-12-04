@@ -1,4 +1,4 @@
-# Lokalne środowisko i ustawienia edytora
+# Local environments and editor settings
 /.venv/
 /venv/
 /.vscode/
@@ -6,7 +6,7 @@
 .env.*
 !.env.example
 
-# Cache Pythona i Jupytera
+# Python and Jupyter caches
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
@@ -14,15 +14,16 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 
-# Pliki robocze i logi
+# Temporary files, archives, and logs
 /tmp/
 *.tmp
 *.log
+*.zip
 .DS_Store
 Thumbs.db
 Desktop.ini
 
-# Pliki pomocnicze LaTeX; końcowy PDF w katalogu głównym zostaje w repo
+# LaTeX build artifacts and local generated outputs (final report.pdf stays tracked)
 *.aux
 *.out
 *.toc
@@ -35,28 +36,8 @@ Desktop.ini
 *.synctex.gz
 *.fls
 *.fdb_latexmk
-/latex/*.pdf
-
-# Modele i historie treningów odtwarzane przez notatniki
-/results/**/autoencoders/
-*.pt
-*.pth
-*.pkl
-*.joblib
-
-# Kopie wyników poszczególnych foldów i ich podpisy cache
-/results/task_*/cv_*_[0-9].csv
-/results/task_*/cv_*_[0-9].json
-
-# Duża surowa tabela zadania 2; cv_summary.csv pozostaje w repo
-/results/task_2/cv_grid.csv
-
-# Pośrednie oceny modeli używane przy budowie zespołów
-/results/task_3/base_oof_*.csv
-/results/task_3/base_test_*.csv
-
-# Druga kopia tego samego podsumowania kontroli
-/results/review_verification.json
-/baza_pytan_obrona.md
 /latex
 /results
+
+# Personal defense notes
+/baza_pytan_obrona.md
