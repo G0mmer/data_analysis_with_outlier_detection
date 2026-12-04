@@ -1,21 +1,62 @@
-.venv/
+# Lokalne środowisko i ustawienia edytora
+/.venv/
+/venv/
+/.vscode/
+.env
+.env.*
+!.env.example
+
+# Cache Pythona i Jupytera
 __pycache__/
+*.py[cod]
 .ipynb_checkpoints/
-tmp/
-/.vscode
-*.aux
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Pliki robocze i logi
+/tmp/
+*.tmp
 *.log
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Pliki pomocnicze LaTeX; końcowy PDF w katalogu głównym zostaje w repo
+*.aux
 *.out
 *.toc
+*.lof
+*.lot
+*.bbl
+*.blg
+*.bcf
+*.run.xml
 *.synctex.gz
 *.fls
 *.fdb_latexmk
-*.aux
-*.log
-*.out
-*.toc
-*.synctex.gz
-*.fls
-*.fdb_latexmk
-latex/
-results/
+/latex/*.pdf
+
+# Modele i historie treningów odtwarzane przez notatniki
+/results/**/autoencoders/
+*.pt
+*.pth
+*.pkl
+*.joblib
+
+# Kopie wyników poszczególnych foldów i ich podpisy cache
+/results/task_*/cv_*_[0-9].csv
+/results/task_*/cv_*_[0-9].json
+
+# Duża surowa tabela zadania 2; cv_summary.csv pozostaje w repo
+/results/task_2/cv_grid.csv
+
+# Pośrednie oceny modeli używane przy budowie zespołów
+/results/task_3/base_oof_*.csv
+/results/task_3/base_test_*.csv
+
+# Druga kopia tego samego podsumowania kontroli
+/results/review_verification.json
+/baza_pytan_obrona.md
+/latex
+/results

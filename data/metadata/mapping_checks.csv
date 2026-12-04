@@ -1,0 +1,4 @@
+dataset,rows_verified,max_standardized_distance,source_url
+cardio,1831,4.460403188197543e-07,https://archive.ics.uci.edu/dataset/193/cardiotocography
+musk,3062,0.0,https://archive.ics.uci.edu/dataset/75/musk+version+2
+satimage-2,5803,0.0,https://archive.ics.uci.edu/dataset/146/statlog+landsat+satellite
